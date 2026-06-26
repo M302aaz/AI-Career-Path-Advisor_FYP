@@ -1,0 +1,199 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": {
+        "en": "Which subjects do you enjoy the most?",
+        "ur": "آپ کو سب سے زیادہ کون سے مضامین پسند ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Math & Computers", "ur": "ریاضی اور کمپیوٹر" }, "career_tag": "tech" },
+        { "text": { "en": "Biology & Chemistry", "ur": "حیاتیات اور کیمیا" }, "career_tag": "medical" },
+        { "text": { "en": "Business & Economics", "ur": "کاروبار اور معاشیات" }, "career_tag": "business" },
+        { "text": { "en": "Arts & Social Studies", "ur": "فنون اور سماجی علوم" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 2,
+      "question": {
+        "en": "What kind of work do you prefer?",
+        "ur": "آپ کس قسم کا کام پسند کرتے ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Problem-solving and coding", "ur": "مسئلہ حل کرنا اور کوڈنگ" }, "career_tag": "tech" },
+        { "text": { "en": "Helping and treating people", "ur": "لوگوں کی مدد اور علاج کرنا" }, "career_tag": "medical" },
+        { "text": { "en": "Managing, planning, and leading", "ur": "انتظام، منصوبہ بندی اور قیادت" }, "career_tag": "business" },
+        { "text": { "en": "Creative and expressive work", "ur": "تخلیقی اور اظہار پر مبنی کام" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 3,
+      "question": {
+        "en": "What is your strongest skill?",
+        "ur": "آپ کی سب سے مضبوط مہارت کیا ہے؟"
+      },
+      "options": [
+        { "text": { "en": "Logical thinking", "ur": "منطقی سوچ" }, "career_tag": "tech" },
+        { "text": { "en": "Empathy and patience", "ur": "ہمدردی اور صبر" }, "career_tag": "medical" },
+        { "text": { "en": "Communication and leadership", "ur": "رابطہ اور قیادت" }, "career_tag": "business" },
+        { "text": { "en": "Creativity", "ur": "تخلیقی صلاحیت" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 4,
+      "question": {
+        "en": "What were your matriculation marks?",
+        "ur": "آپ کے میٹرک کے نمبر کیا تھے؟"
+      },
+      "options": [
+        { "text": { "en": "Above 90%", "ur": "۹۰٪ سے زیادہ" }, "career_tag": "high_achiever" },
+        { "text": { "en": "80-89%", "ur": "۸۰-۸۹٪" }, "career_tag": "achiever" },
+        { "text": { "en": "70-79%", "ur": "۷۰-۷۹٪" }, "career_tag": "average" },
+        { "text": { "en": "Below 70%", "ur": "۷۰٪ سے کم" }, "career_tag": "needs_guidance" }
+      ]
+    },
+    {
+      "id": 5,
+      "question": {
+        "en": "What were your intermediate marks?",
+        "ur": "آپ کے انٹرمیڈیٹ کے نمبر کیا تھے؟"
+      },
+      "options": [
+        { "text": { "en": "Above 90%", "ur": "۹۰٪ سے زیادہ" }, "career_tag": "high_achiever" },
+        { "text": { "en": "80-89%", "ur": "۸۰-۸۹٪" }, "career_tag": "achiever" },
+        { "text": { "en": "70-79%", "ur": "۷۰-۷۹٪" }, "career_tag": "average" },
+        { "text": { "en": "Below 70%", "ur": "۷۰٪ سے کم" }, "career_tag": "needs_guidance" }
+      ]
+    },
+    {
+      "id": 6,
+      "question": {
+        "en": "Which type of subjects do you prefer?",
+        "ur": "آپ کس قسم کے مضامین کو ترجیح دیتے ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Mathematics and Engineering subjects", "ur": "ریاضی اور انجینئرنگ کے مضامین" }, "career_tag": "tech" },
+        { "text": { "en": "Biology and Health sciences", "ur": "حیاتیات اور صحت کے علوم" }, "career_tag": "medical" },
+        { "text": { "en": "Economics, Accounting, and Management", "ur": "معاشیات، اکاؤنٹنگ، اور مینجمنٹ" }, "career_tag": "business" },
+        { "text": { "en": "Literature, History, and Arts", "ur": "ادب، تاریخ، اور فنون" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 7,
+      "question": {
+        "en": "When solving a problem, you mostly:",
+        "ur": "مسئلہ حل کرتے وقت آپ عموماً کیا کرتے ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Analyze data and find patterns", "ur": "ڈیٹا کا تجزیہ اور پیٹرن تلاش کرنا" }, "career_tag": "tech" },
+        { "text": { "en": "Consider people's needs and impact", "ur": "لوگوں کی ضروریات اور اثرات پر غور کرنا" }, "career_tag": "medical" },
+        { "text": { "en": "Look for strategic and efficient solutions", "ur": "حکمت عملی اور موثر حل تلاش کرنا" }, "career_tag": "business" },
+        { "text": { "en": "Think outside the box creatively", "ur": "تخلیقی طور پر نئے انداز سے سوچنا" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 8,
+      "question": {
+        "en": "Which activity do you enjoy the most?",
+        "ur": "آپ کو سب سے زیادہ کون سی سرگرمی پسند ہے؟"
+      },
+      "options": [
+        { "text": { "en": "Programming or building gadgets", "ur": "پروگرامنگ یا گیجٹس بنانا" }, "career_tag": "tech" },
+        { "text": { "en": "Volunteering or caring for others", "ur": "رضاکارانہ کام یا دوسروں کی دیکھ بھال" }, "career_tag": "medical" },
+        { "text": { "en": "Running projects or leading teams", "ur": "پروجیکٹس چلانا یا ٹیم کی قیادت کرنا" }, "career_tag": "business" },
+        { "text": { "en": "Painting, writing, or performing arts", "ur": "پینٹنگ، تحریر، یا پرفارمنگ آرٹس" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 9,
+      "question": {
+        "en": "Logical puzzle: If all cats are animals, and some animals are playful, which is true?",
+        "ur": "منطقی پہیلی: اگر تمام بلیاں جانور ہیں، اور کچھ جانور کھیل کود پسند کرتے ہیں، تو کون سا درست ہے؟"
+      },
+      "options": [
+        { "text": { "en": "All cats are playful", "ur": "تمام بلیاں کھیل کود پسند کرتی ہیں" }, "career_tag": "arts" },
+        { "text": { "en": "Some cats might be playful", "ur": "کچھ بلیاں شاید کھیل کود پسند کریں" }, "career_tag": "tech" },
+        { "text": { "en": "No cats are playful", "ur": "کوئی بلی کھیل کود پسند نہیں کرتی" }, "career_tag": "medical" },
+        { "text": { "en": "Cannot determine", "ur": "تعیین نہیں کیا جا سکتا" }, "career_tag": "business" }
+      ]
+    },
+    {
+      "id": 10,
+      "question": {
+        "en": "Math puzzle: If 3x + 5 = 20, what is x?",
+        "ur": "ریاضی کی پہیلی: اگر 3x + 5 = 20 ہو تو x کیا ہوگا؟"
+      },
+      "options": [
+        { "text": { "en": "5", "ur": "۵" }, "career_tag": "tech" },
+        { "text": { "en": "10", "ur": "۱۰" }, "career_tag": "business" },
+        { "text": { "en": "15", "ur": "۱۵" }, "career_tag": "medical" },
+        { "text": { "en": "Cannot solve", "ur": "حل نہیں کر سکتے" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 11,
+      "question": {
+        "en": "Which environment do you prefer for studying?",
+        "ur": "مطالعے کے لیے آپ کس ماحول کو ترجیح دیتے ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Laboratory or computer lab", "ur": "لیبارٹری یا کمپیوٹر لیب" }, "career_tag": "tech" },
+        { "text": { "en": "Hospital or healthcare setting", "ur": "ہسپتال یا صحت کا ماحول" }, "career_tag": "medical" },
+        { "text": { "en": "Office or corporate setting", "ur": "دفتر یا کارپوریٹ ماحول" }, "career_tag": "business" },
+        { "text": { "en": "Studio or creative space", "ur": "اسٹوڈیو یا تخلیقی جگہ" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 12,
+      "question": {
+        "en": "Do you enjoy working under strict rules or more flexibility?",
+        "ur": "کیا آپ سخت قوانین کے تحت کام کرنا پسند کرتے ہیں یا زیادہ لچکدار ماحول؟"
+      },
+      "options": [
+        { "text": { "en": "Strict rules with defined methods", "ur": "متعین طریقوں کے ساتھ سخت قوانین" }, "career_tag": "tech" },
+        { "text": { "en": "Flexible with patient care decisions", "ur": "صحت کی دیکھ بھال میں فیصلوں میں لچک" }, "career_tag": "medical" },
+        { "text": { "en": "Flexible but target-driven", "ur": "لچکدار مگر مقصد پر مرکوز" }, "career_tag": "business" },
+        { "text": { "en": "Flexible with creative freedom", "ur": "تخلیقی آزادی کے ساتھ لچکدار" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 13,
+      "question": {
+        "en": "How do you handle unexpected challenges?",
+        "ur": "آپ غیر متوقع چیلنجز کو کیسے سنبھالتے ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Analyze and troubleshoot logically", "ur": "منطقی تجزیہ اور حل نکالنا" }, "career_tag": "tech" },
+        { "text": { "en": "Assess and care for those affected", "ur": "متاثرین کی دیکھ بھال اور اندازہ لگانا" }, "career_tag": "medical" },
+        { "text": { "en": "Plan strategically to overcome", "ur": "حکمت عملی کے ساتھ حل تلاش کرنا" }, "career_tag": "business" },
+        { "text": { "en": "Think creatively for new solutions", "ur": "تخلیقی طور پر نئے حل تلاش کرنا" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 14,
+      "question": {
+        "en": "Which type of project excites you most?",
+        "ur": "آپ کس قسم کے پروجیکٹ میں سب سے زیادہ دلچسپی رکھتے ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Developing software or robots", "ur": "سافٹ ویئر یا روبوٹ تیار کرنا" }, "career_tag": "tech" },
+        { "text": { "en": "Medical research or patient care", "ur": "طبی تحقیق یا مریضوں کی دیکھ بھال" }, "career_tag": "medical" },
+        { "text": { "en": "Starting a business or managing teams", "ur": "کاروبار شروع کرنا یا ٹیم کی قیادت کرنا" }, "career_tag": "business" },
+        { "text": { "en": "Creating art, music, or literature", "ur": "فن، موسیقی، یا ادب تخلیق کرنا" }, "career_tag": "arts" }
+      ]
+    },
+    {
+      "id": 15,
+      "question": {
+        "en": "Do you enjoy analyzing patterns and numbers?",
+        "ur": "کیا آپ پیٹرنز اور اعداد و شمار کا تجزیہ کرنا پسند کرتے ہیں؟"
+      },
+      "options": [
+        { "text": { "en": "Yes, very much", "ur": "جی ہاں، بہت پسند ہے" }, "career_tag": "tech" },
+        { "text": { "en": "Yes, if related to health or biology", "ur": "جی ہاں، اگر صحت یا حیاتیات سے متعلق ہو" }, "career_tag": "medical" },
+        { "text": { "en": "Yes, for business or finance", "ur": "جی ہاں، کاروبار یا مالیات کے لیے" }, "career_tag": "business" },
+        { "text": { "en": "No, prefer creative expression", "ur": "نہیں، تخلیقی اظہار کو ترجیح دیتا ہوں" }, "career_tag": "arts" }
+      ]
+    }
+  ]
+}
